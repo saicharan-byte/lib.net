@@ -1,0 +1,14 @@
+===== LIBRARY REPORT =====
+
+Total Books: 8
+Total Copies: 32
+Available Copies: 28
+Borrowed Copies: 4
+Total Users: 2
+Total Borrow Records: 2
+Pending Borrows: 1
+Returned: 1
+Top Category: Algorithms
+Most Borrowed: Java Basics
+
+===== END OF REPORT =====

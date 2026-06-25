@@ -1,0 +1,7 @@
+102,DSA Guide,Mark Allen,Algorithms,2021,3,2
+103,Spring Boot,Rod Johnson,Programming,2022,4,4
+104,Python Crash Course,Eric Matthes,Programming,2019,6,5
+105,JDBC Handbook,Cay Horstmann,Database,2020,3,3
+106,OOP Concepts,Bjarne Stroustrup,Programming,2018,4,3
+107,Algorithm Design,Jon Kleinberg,Algorithms,2021,5,5
+108,Collections Framework,Joshua Bloch,Programming,2017,2,2
